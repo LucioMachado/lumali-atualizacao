@@ -1,6 +1,6 @@
 {
-  "code": 20,
-  "name": "2.0.0",
-  "notes": "• Menu em cima, como no LUMA da TV\n• Logos dos streamings no Início\n• Perfis, timer para dormir e ordem das listas\n• Atualização automática pelo GitHub",
-  "url": "https://github.com/LucioMachado/lumali-atualizacao/releases/download/win-20/Lumali-Player-Instalador.exe"
+  "code": 21,
+  "name": "2.0.1",
+  "notes": "• Sinopse do filme antes de assistir\n• Setas na fileira de streamings\n• Menu em cima, como no LUMA da TV\n• Logos dos streamings no Início\n• Perfis, timer para dormir e ordem das listas\n• Atualização automática pelo GitHub",
+  "url": "https://github.com/LucioMachado/lumali-atualizacao/releases/download/win-21/Lumali-Player-Instalador.exe"
 }
