@@ -1,6 +1,6 @@
 {
-  "code": 23,
-  "name": "2.0.3",
-  "notes": "• Configurações refeitas: Geral, Reprodutor, Aparência, Guia (EPG), Controle parental, Categorias, Listas, Backup, Atualização e Sobre o app\n• Esconder categorias sem PIN\n• Backup e restauração de favoritos e ajustes (sem senhas)\n• Iniciar com o Windows e abrir o último canal ao iniciar\n• Botão Trailer na sinopse do filme\n• Novo ícone e nome Luma Player\n• Menus em retângulos arredondados",
-  "url": "https://github.com/LucioMachado/lumali-atualizacao/releases/download/win-23/Lumali-Player-Instalador.exe"
+  "code": 24,
+  "name": "2.0.4",
+  "notes": "• Editar listas (nome, servidor, usuário, senha ou link)\n• Adicionar nova lista: ao cancelar volta para as Configurações\n• Perfil principal pode ser excluído (sempre sobra um perfil)\n• Renomear o perfil em uso, direto na Geral\n• Janelinhas abertas das Configurações agora aparecem na frente\n• Configurações refeitas, Categorias, Backup e Sobre o app",
+  "url": "https://github.com/LucioMachado/lumali-atualizacao/releases/download/win-24/Lumali-Player-Instalador.exe"
 }
