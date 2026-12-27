@@ -1,6 +1,6 @@
 {
-  "code": 25,
-  "name": "2.0.5",
-  "notes": "• Novo ícone e logotipo do Luma Player\n• Corrigido: campos de texto da edição de lista que não aceitavam digitação\n• Editar listas (nome, servidor, usuário, senha ou link)\n• Perfil principal pode ser excluído (sempre sobra um perfil)\n• Configurações refeitas, Categorias, Backup e Sobre o app",
-  "url": "https://github.com/LucioMachado/lumali-atualizacao/releases/download/win-25/Lumali-Player-Instalador.exe"
+  "code": 26,
+  "name": "2.0.6",
+  "notes": "• Nome Luma Player no atalho e na lista de aplicativos do Windows\n• Corrigido: texto cortado nos retângulos do menu lateral\n• Novo ícone e logotipo do Luma Player\n• Corrigido: campos de texto da edição de lista\n• Editar listas e excluir o perfil principal\n• Configurações refeitas, Categorias, Backup e Sobre o app",
+  "url": "https://github.com/LucioMachado/lumali-atualizacao/releases/download/win-26/Lumali-Player-Instalador.exe"
 }
