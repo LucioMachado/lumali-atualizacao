@@ -1,6 +1,6 @@
 {
-  "code": 26,
-  "name": "2.0.6",
-  "notes": "• Nome Luma Player no atalho e na lista de aplicativos do Windows\n• Corrigido: texto cortado nos retângulos do menu lateral\n• Novo ícone e logotipo do Luma Player\n• Corrigido: campos de texto da edição de lista\n• Editar listas e excluir o perfil principal\n• Configurações refeitas, Categorias, Backup e Sobre o app",
-  "url": "https://github.com/LucioMachado/lumali-atualizacao/releases/download/win-26/Lumali-Player-Instalador.exe"
+  "code": 27,
+  "name": "2.0.7",
+  "notes": "• Tela cheia: ao mexer o mouse aparece a barra de baixo (Qualidade, Áudio, Legendas, Tela e Dormir)\n• Tela cheia: guia de programação (EPG) do canal e faixa com os canais da categoria\n• Tela cheia: coluna de categorias ao lado da lista de canais (botão ☰ esconde ou mostra)\n• Nome Luma Player no atalho e na lista de aplicativos do Windows\n• Editar listas e excluir o perfil principal\n• Configurações refeitas, Categorias, Backup e Sobre o app",
+  "url": "https://github.com/LucioMachado/lumali-atualizacao/releases/download/win-27/Lumali-Player-Instalador.exe"
 }
