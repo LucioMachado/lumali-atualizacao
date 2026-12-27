@@ -1,6 +1,6 @@
 {
-  "code": 28,
-  "name": "2.0.8",
-  "notes": "• Sem a barra de título do Windows: só o logo do Luma Player no menu de cima (maior)\n• Botão ⛶ no canto do vídeo e duplo clique para a tela cheia com os menus\n• Tela de abertura com animação\n• A atualização automática confere se o instalador veio inteiro\n• Tela cheia: barra de baixo (Qualidade, Áudio, Legendas, Tela e Dormir), guia (EPG), faixa de canais e categorias\n• Editar listas e excluir o perfil principal\n• Configurações refeitas, Categorias, Backup e Sobre o app",
-  "url": "https://github.com/LucioMachado/lumali-atualizacao/releases/download/win-28/Lumali-Player-Instalador.exe"
+  "code": 29,
+  "name": "2.0.9",
+  "notes": "• Canais: em uma categoria, a tela mostra a lista de canais ao lado das categorias e o mini player com o guia (EPG); em \"Todas\" ficam os blocos\n• Tela cheia: categorias no canto esquerdo e a lista de canais ao lado delas, sem os blocos embaixo\n• Sem a barra de título do Windows: só o logo do Luma Player no menu de cima (maior)\n• Botão ⛶ no canto do vídeo e duplo clique para a tela cheia com os menus\n• Tela de abertura com animação\n• A atualização automática confere se o instalador veio inteiro\n• Tela cheia: barra de baixo (Qualidade, Áudio, Legendas, Tela e Dormir) e guia (EPG)\n• Editar listas e excluir o perfil principal",
+  "url": "https://github.com/LucioMachado/lumali-atualizacao/releases/download/win-29/Lumali-Player-Instalador.exe"
 }
