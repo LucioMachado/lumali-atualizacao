@@ -1,6 +1,6 @@
 {
-  "code": 21,
-  "name": "2.0.1",
-  "notes": "• Sinopse do filme antes de assistir\n• Setas na fileira de streamings\n• Menu em cima, como no LUMA da TV\n• Logos dos streamings no Início\n• Perfis, timer para dormir e ordem das listas\n• Atualização automática pelo GitHub",
-  "url": "https://github.com/LucioMachado/lumali-atualizacao/releases/download/win-21/Lumali-Player-Instalador.exe"
+  "code": 23,
+  "name": "2.0.3",
+  "notes": "• Configurações refeitas: Geral, Reprodutor, Aparência, Guia (EPG), Controle parental, Categorias, Listas, Backup, Atualização e Sobre o app\n• Esconder categorias sem PIN\n• Backup e restauração de favoritos e ajustes (sem senhas)\n• Iniciar com o Windows e abrir o último canal ao iniciar\n• Botão Trailer na sinopse do filme\n• Novo ícone e nome Luma Player\n• Menus em retângulos arredondados",
+  "url": "https://github.com/LucioMachado/lumali-atualizacao/releases/download/win-23/Lumali-Player-Instalador.exe"
 }
